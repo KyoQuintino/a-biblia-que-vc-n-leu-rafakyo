@@ -15,7 +15,7 @@ import {
   X,
 } from "lucide-react";
 
-const checkoutUrl = "https://go.hotmart.com/U107490929E?dp=1";
+const checkoutUrl = "https://go.hotmart.com/D108120243C?dp=1";
 
 const themes = [
   {

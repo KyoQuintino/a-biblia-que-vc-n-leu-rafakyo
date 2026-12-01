@@ -61,4 +61,4 @@ Conteúdo e imagens destinados ao projeto **A Bíblia que Você Não Leu**. Defi
 
 ## Checkout
 
-O botão principal da oferta está conectado ao checkout da Hotmart: `https://go.hotmart.com/U107490929E?dp=1`.
+O botão principal da oferta está conectado ao checkout da Hotmart: `https://go.hotmart.com/D108120243C?dp=1`.
